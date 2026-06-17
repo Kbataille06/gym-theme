@@ -57,7 +57,7 @@
 @keyframes pulse-dot { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
 
 /* Avis en avant (image petite 75px + texte, gradient gris vertical) */
-.review-highlight { display: flex; gap: 10px; align-items: center; border-radius: 10px; padding: 12px; background: linear-gradient(180deg, #dadada, #545454); color: #f2f3f5; }
+.review-highlight { display: flex; gap: 10px; align-items: center; border-radius: 10px; padding: 12px; background: linear-gradient(180deg, #23272e, #15181c); color: #f2f3f5; }
 .review-highlight__media { width: 75px; height: 75px; flex-shrink: 0; border-radius: 8px; overflow: hidden; }
 .review-highlight__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .review-highlight__body { flex: 1; min-width: 0; }
@@ -225,7 +225,7 @@
 .bundle__option.selected .bundle__radio::after { content: ''; position: absolute; inset: 3px; border-radius: 50%; background: #c2f93a; }
 .bundle__main { display: flex; flex-direction: column; gap: 2px; }
 .bundle__qty { font-size: 18px; font-weight: 700; color: #f2f3f5; display: inline-flex; align-items: center; gap: 8px; }
-.bundle__save { font-size: 10px; font-weight: 700; color: #f2f3f5; background: #e6e6e4; padding: 2px 6px; border-radius: 3px; }
+.bundle__save { font-size: 10px; font-weight: 700; color: #f2f3f5; background: #23272e; padding: 2px 6px; border-radius: 3px; }
 .bundle__subtext { font-size: 12px; color: #8a8c8e; }
 .bundle__pricing { text-align: right; display: flex; flex-direction: column; }
 .bundle__price { font-size: 18px; font-weight: 700; color: #f2f3f5; }
@@ -407,7 +407,7 @@
 .reviews__verified svg { flex-shrink: 0; fill: #00a4ff; }
 .reviews__text { font-size: 14px; font-weight: 400; letter-spacing: -0.3px; line-height: 1.6; color: #f2f3f5; }
 /* Mini-carte produit : fond gris clair */
-.reviews__product-card { display: flex; gap: 10px; align-items: center; background: #f6f6f6; border-radius: 8px; padding: 10px; margin-top: 4px; }
+.reviews__product-card { display: flex; gap: 10px; align-items: center; background: #181b20; border-radius: 8px; padding: 10px; margin-top: 4px; }
 .reviews__product-img { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; background: #23272e; flex-shrink: 0; }
 .reviews__product-img--ph { background: linear-gradient(135deg,#2a2e35,#eee); }
 .reviews__product-info { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
