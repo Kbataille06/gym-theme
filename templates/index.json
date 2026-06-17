@@ -1,0 +1,74 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "NOUVEAU",
+        "heading": "Accroche. Filme.",
+        "heading_accent": "Domine.",
+        "subheading": "Le support magnétique qui transforme n'importe quelle surface métallique en trépied. Pensé pour la salle de sport.",
+        "button_label": "JE LE VEUX",
+        "show_trust_strip": true,
+        "bg_color": "#0e1013"
+      }
+    },
+    "product-journey": {
+      "type": "product-journey",
+      "settings": {},
+      "blocks": {
+        "step-1": { "type": "step", "settings": { "title": "Accroche.", "description": "Pose-le sur une machine, un rack ou un miroir : l'aimant industriel tient instantanément." } },
+        "step-2": { "type": "step", "settings": { "title": "Ajuste.", "description": "Rotation 360° pour cadrer parfaitement tes séries, à la verticale comme à l'horizontale." } },
+        "step-3": { "type": "step", "settings": { "title": "Filme.", "description": "Capture chaque rep, suis ta forme, partage tes perfs. Sans trépied, sans les mains." } }
+      },
+      "blocks_order": ["step-1", "step-2", "step-3"]
+    },
+    "promo-banner": {
+      "type": "promo-banner",
+      "settings": {
+        "eyebrow": "Stock limité",
+        "heading": "Dernier Drop\nde la Série Noire",
+        "description": "Production limitée à cause de la demande. Une fois ce lot écoulé, il faudra attendre le prochain réassort — sécurise le tien maintenant.",
+        "button_label": "JE LE VEUX",
+        "badge_text": "Garantie 30 jours satisfait ou remboursé",
+        "bg_color": "#15181c",
+        "overlay_opacity": 45
+      }
+    },
+    "fam-reviews": {
+      "type": "fam-reviews",
+      "settings": {
+        "heading": "La commu' valide",
+        "subheading": "Ce que les sportifs pensent du support GripForce"
+      },
+      "blocks": {
+        "review-1": { "type": "review", "settings": { "author_name": "Maxime D.", "review_title": "Game changer à la salle", "review_text": "Je filme toutes mes séries sans déranger personne. L'aimant tient sur tout, même sur la cage à squat. Bluffant.", "review_date": "Évalué en France le 12 mars 2026", "helpful_count": "23", "rating": 5, "verified": true } },
+        "review-2": { "type": "review", "settings": { "author_name": "Sarah L.", "review_title": "Ultra solide", "review_text": "Je pensais que ça bougerait, mais non. Mon téléphone reste stable même quand je tape fort sur la machine à côté.", "review_date": "Évalué en France le 28 février 2026", "helpful_count": "17", "rating": 5, "verified": true } },
+        "review-3": { "type": "review", "settings": { "author_name": "Yanis B.", "review_title": "Plus jamais sans", "review_text": "Fini de poser le tel par terre ou de demander à quelqu'un. Je l'emporte dans mon sac partout, il est compact.", "review_date": "Évalué en France le 5 février 2026", "helpful_count": "31", "rating": 5, "verified": true } }
+      },
+      "blocks_order": ["review-1", "review-2", "review-3"]
+    },
+    "marquee": {
+      "type": "marquee-bar",
+      "settings": { "bg_style": "solid", "bg_color": "#07080a", "text_color": "#c2f93a" },
+      "blocks": {
+        "item-1": { "type": "item", "settings": { "icon": "✓", "text": "AIMANT INDUSTRIEL" } },
+        "item-2": { "type": "item", "settings": { "icon": "✓", "text": "ROTATION 360°" } },
+        "item-3": { "type": "item", "settings": { "icon": "✓", "text": "LIVRAISON RAPIDE" } },
+        "item-4": { "type": "item", "settings": { "icon": "✓", "text": "30 JOURS SATISFAIT OU REMBOURSÉ" } }
+      },
+      "blocks_order": ["item-1", "item-2", "item-3", "item-4"]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": { "heading": "Questions fréquentes" },
+      "blocks": {
+        "q1": { "type": "question", "settings": { "question": "Ça tient sur toutes les surfaces ?", "answer": "Sur toutes les surfaces métalliques (machines, racks, miroirs, casiers…). Pour les surfaces non-métalliques, une plaque adhésive est incluse." } },
+        "q2": { "type": "question", "settings": { "question": "Mon téléphone risque-t-il de tomber ?", "answer": "Non — l'aimant néodyme supporte largement le poids d'un smartphone avec coque, même en cas de vibrations." } },
+        "q3": { "type": "question", "settings": { "question": "Est-il compatible avec mon téléphone ?", "answer": "Oui, compatible avec tous les smartphones (MagSafe ou via la plaque métallique fournie pour les autres modèles)." } },
+        "q4": { "type": "question", "settings": { "question": "Quelle est la politique de retour ?", "answer": "Garantie satisfait ou remboursé de 30 jours sur toutes les commandes." } }
+      },
+      "blocks_order": ["q1", "q2", "q3", "q4"]
+    }
+  },
+  "order": ["hero", "product-journey", "promo-banner", "fam-reviews", "marquee", "faq"]
+}

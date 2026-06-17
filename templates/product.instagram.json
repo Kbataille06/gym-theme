@@ -1,0 +1,274 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-main": {
+      "type": "product",
+      "blocks": {
+        "faq_item_nCJhxp": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Quelle est la qualité du son ?",
+            "answer": "Exceptionnelle. Aigus nets, médiums équilibrés et basses propres."
+          }
+        },
+        "faq_item_n6V7G7": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Quelle est la qualité du son ?",
+            "answer": "Exceptionnelle. Aigus nets, médiums équilibrés et basses propres."
+          }
+        },
+        "faq_item_LHjYxx": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Quelle est la qualité du son ?",
+            "answer": "Exceptionnelle. Aigus nets, médiums équilibrés et basses propres."
+          }
+        },
+        "faq_item_yKy8mD": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Quelle est la qualité du son ?",
+            "answer": "Exceptionnelle. Aigus nets, médiums équilibrés et basses propres."
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_nCJhxp",
+        "faq_item_n6V7G7",
+        "faq_item_LHjYxx",
+        "faq_item_yKy8mD"
+      ],
+      "settings": {
+        "product": "",
+        "show_award_badge": false,
+        "award_title": "MEILLEURE VENTE SUR TIKTOK",
+        "award_sub": "élu l'un des meilleurs produits sur TikTok",
+        "rating_style": "text",
+        "rating_label": "Noté 4,9",
+        "review_score": "(8 046 avis)",
+        "show_price": true,
+        "show_bullets": true,
+        "bullet_1": "Son cristallin",
+        "bullet_2": "Chrome premium",
+        "bullet_3": "Conçu pour un usage quotidien",
+        "show_low_stock": true,
+        "low_stock_text": "STOCK FAIBLE (9 ARTICLES), PRÊT À EXPÉDIER",
+        "show_tiktok_comment": false,
+        "tiktok_user": "dontolivermusic",
+        "tiktok_likes": "9,2K",
+        "tiktok_text": "@chromabuds sont incroyables. J'adore la finition chrome. Je les porte tout le temps 🔥",
+        "tiktok_time": "il y a 3j",
+        "bundle_heading": "Édition Limitée - Bientôt épuisé",
+        "show_dynamic_checkout": true,
+        "payment_options_text": "Plus d'options de paiement",
+        "show_viewer_notice": true,
+        "viewer_text": "Vente rapide ! 39 personnes regardent ce produit",
+        "guarantee_text": "Garantie 30 jours satisfait ou remboursé | Retours gratuits",
+        "show_replica_warning": false,
+        "show_review_highlight": true,
+        "rh_author": "Leo Baker",
+        "rh_verified": true,
+        "rh_text": "Ces couleurs chrome sont incroyables ! J'ai pris le pack et je ne suis pas déçu. Je recommande avant qu'ils soient à nouveau épuisés.",
+        "show_video_carousel": true,
+        "video_heading": "Voir en action",
+        "video_badge_icon": "instagram",
+        "video_badge": "Plus de 42M de vues sur Instagram",
+        "video_1": "shopify://files/videos/1.mp4",
+        "video_2": "shopify://files/videos/2.mp4",
+        "video_3": "shopify://files/videos/3.mp4",
+        "video_4": "shopify://files/videos/4.mp4",
+        "show_inline_faq": true,
+        "inline_desc_label": "Description"
+      }
+    },
+    "marquee": {
+      "type": "marquee-bar",
+      "settings": {
+        "bg_color": "#313233",
+        "text_color": "#ffffff"
+      }
+    },
+    "tried": {
+      "type": "tried-tested",
+      "blocks": {
+        "photo_zmTEeh": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_LBbdxM": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_KQNEA8": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_TiUFpx": {
+          "type": "photo",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "photo_zmTEeh",
+        "photo_LBbdxM",
+        "photo_KQNEA8",
+        "photo_TiUFpx"
+      ],
+      "settings": {
+        "heading": "Testé, Approuvé, Adopté",
+        "subheading": "Découvrez comment nos clients portent Chroma",
+        "button_label": "Profiter de l'offre - 54%",
+        "button_url": "",
+        "rating_text": "Noté 4,9/5 par 8 000+ clients satisfaits"
+      }
+    },
+    "where-fashion": {
+      "type": "image-feature-list",
+      "blocks": {
+        "feature_UR93TF": {
+          "type": "feature",
+          "settings": {
+            "icon": "diamond",
+            "title": "Chrome Premium",
+            "description": "Boîtier métallique poli qui ne fait pas qu'impressionner — il est conçu pour durer."
+          }
+        },
+        "feature_JT4Q7a": {
+          "type": "feature",
+          "settings": {
+            "icon": "diamond",
+            "title": "Chrome Premium",
+            "description": "Boîtier métallique poli qui ne fait pas qu'impressionner — il est conçu pour durer."
+          }
+        },
+        "feature_D4YiBQ": {
+          "type": "feature",
+          "settings": {
+            "icon": "diamond",
+            "title": "Chrome Premium",
+            "description": "Boîtier métallique poli qui ne fait pas qu'impressionner — il est conçu pour durer."
+          }
+        },
+        "feature_FMmzNj": {
+          "type": "feature",
+          "settings": {
+            "icon": "diamond",
+            "title": "Chrome Premium",
+            "description": "Boîtier métallique poli qui ne fait pas qu'impressionner — il est conçu pour durer."
+          }
+        }
+      },
+      "block_order": [
+        "feature_UR93TF",
+        "feature_JT4Q7a",
+        "feature_D4YiBQ",
+        "feature_FMmzNj"
+      ],
+      "settings": {
+        "heading": "où la mode",
+        "heading_accent": "rencontre la fonction",
+        "subheading": "Ces écouteurs chrome allient style saisissant et performance fiable. Un son clair et immersif dans un look impossible à ignorer.",
+        "image": "shopify://shop_images/create_the_same_exact_photo_but_change_the_colour_of_the_outfit_to_blue_like_this_colour_in_the_photo_im_providing._keep_the_angle_side_view._make_the_women_pregnant_with_a_bigger_bel.png",
+        "bg_color": "#f6f6f8"
+      }
+    },
+    "built-device": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "text-right",
+        "image": "shopify://shop_images/wiretypes_200x2x2.webp",
+        "heading": "Compatible Avec Tous Vos Appareils",
+        "text": "USB-C ou Lightning, ces écouteurs se branchent partout — smartphone, tablette, ordinateur. Un son instantané sans aucune configuration.",
+        "button_label": "",
+        "button_url": ""
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "review_mq9Xc4": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ethan, USA",
+            "verified": true,
+            "review_text": "I bought the gold chromabuds after wearing the silver. They match more outfits! Quality is fire.",
+            "product_name": "Chroma Wired Buds",
+            "product_price": "$29.99",
+            "purchase_date": "May 24th, 2026"
+          }
+        },
+        "review_w3Lx3q": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ethan, USA",
+            "verified": true,
+            "review_text": "I bought the gold chromabuds after wearing the silver. They match more outfits! Quality is fire.",
+            "product_name": "Chroma Wired Buds",
+            "product_price": "$29.99",
+            "purchase_date": "May 24th, 2026"
+          }
+        },
+        "review_TByQtK": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ethan, USA",
+            "verified": true,
+            "review_text": "I bought the gold chromabuds after wearing the silver. They match more outfits! Quality is fire.",
+            "product_name": "Chroma Wired Buds",
+            "product_price": "$29.99",
+            "purchase_date": "May 24th, 2026"
+          }
+        },
+        "review_wdzBfD": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ethan, USA",
+            "verified": true,
+            "review_text": "I bought the gold chromabuds after wearing the silver. They match more outfits! Quality is fire.",
+            "product_name": "Chroma Wired Buds",
+            "product_price": "$29.99",
+            "purchase_date": "May 24th, 2026"
+          }
+        }
+      },
+      "block_order": [
+        "review_mq9Xc4",
+        "review_w3Lx3q",
+        "review_TByQtK",
+        "review_wdzBfD"
+      ],
+      "settings": {
+        "show_aggregate": true,
+        "aggregate_score": "4,83/5",
+        "aggregate_count": "+8 046",
+        "heading": "Avis",
+        "heading_accent": "clients",
+        "subheading": "Découvrez ce que nos clients pensent de nos écouteurs"
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "heading": "Questions fréquentes"
+      }
+    }
+  },
+  "order": [
+    "product-main",
+    "marquee",
+    "tried",
+    "where-fashion",
+    "built-device",
+    "reviews",
+    "faq"
+  ]
+}

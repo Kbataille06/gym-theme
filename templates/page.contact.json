@@ -1,0 +1,75 @@
+{
+  "sections": {
+    "marquee-grey": {
+      "type": "marquee-bar",
+      "settings": {
+        "bg_style": "gradient",
+        "gradient_start": "#ffffff",
+        "gradient_end": "#5f6264",
+        "text_color": "#fffefd"
+      },
+      "blocks": {
+        "m1": { "type": "item", "settings": { "icon": "✓", "text": "SATISFACTION GARANTIE" } },
+        "m2": { "type": "item", "settings": { "icon": "✓", "text": "QUALITÉ PREMIUM" } },
+        "m3": { "type": "item", "settings": { "icon": "✓", "text": "LIVRAISON RAPIDE" } }
+      },
+      "blocks_order": ["m1", "m2", "m3"]
+    },
+    "contact-main": {
+      "type": "contact-wholesale",
+      "settings": {
+        "heading": "Demande Wholesale !",
+        "intro": "Devenez partenaire de Chroma pour offrir à vos clients un audio premium — nos écouteurs sont disponibles pour les acheteurs en gros à partir de 150 unités.",
+        "include_label": "À inclure dans le formulaire :",
+        "form_heading": "Formulaire de contact",
+        "ph_name": "Nom",
+        "ph_email": "E-mail",
+        "ph_phone": "Numéro de téléphone",
+        "ph_comment": "Commentaire",
+        "button_label": "Envoyer",
+        "success_text": "Merci ! Votre message a bien été envoyé."
+      },
+      "blocks": {
+        "h1": { "type": "hint", "settings": { "label": "Nombre d'unités", "text": "Combien d'écouteurs souhaitez-vous commander ?" } },
+        "h2": { "type": "hint", "settings": { "label": "Date de livraison", "text": "Pour quand avez-vous besoin de votre commande ?" } },
+        "h3": { "type": "hint", "settings": { "label": "Pays", "text": "Depuis quel pays commandez-vous ?" } }
+      },
+      "blocks_order": ["h1", "h2", "h3"]
+    },
+    "what-everyone": {
+      "type": "what-everyone",
+      "settings": {
+        "heading": "ce que tout le monde",
+        "heading_accent": "en dit...",
+        "show_summary": true,
+        "summary_label": "Très bien",
+        "summary_score": "4,9/5",
+        "summary_count": "sur 1046 avis vérifiés",
+        "verified_label": "Client vérifié"
+      },
+      "blocks": {
+        "r1": { "type": "review", "settings": { "title": "Ça vaut le coup !", "text": "On voit qu'ils ne sont pas faits à la va-vite. Le boîtier métallique est solide et le son est net sans déborder. Parfaits pour les trajets.", "author_name": "Jessey M." } },
+        "r2": { "type": "review", "settings": { "title": "On me demande où je les ai eus.", "text": "Ils ressemblent plus à un accessoire qu'à des écouteurs. Super confortables et la connexion sans latence est un vrai plus.", "author_name": "Liam B." } },
+        "r3": { "type": "review", "settings": { "title": "Ajustement parfait", "text": "Ils tiennent parfaitement et ne font pas mal même après des heures. Je les porte en snowboard tout le temps.", "author_name": "Jake A." } },
+        "r4": { "type": "review", "settings": { "title": "Pas déçu", "text": "La finition chrome est super élégante. Le son est excellent et ils sont devenus mes écouteurs du quotidien.", "author_name": "Alex R." } }
+      },
+      "blocks_order": ["r1", "r2", "r3", "r4"]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "heading": "Questions fréquentes",
+        "subheading": "Trouvez les réponses aux questions courantes sur nos produits, la livraison, les retours et plus encore."
+      },
+      "blocks": {
+        "q1": { "type": "question", "settings": { "question": "Ces écouteurs sont-ils compatibles avec mon appareil ?", "answer": "Oui — versions USB-C et Lightning disponibles, compatibles avec tous les appareils modernes." } },
+        "q2": { "type": "question", "settings": { "question": "Comment est la qualité du son ?", "answer": "Exceptionnelle. Aigus nets, médiums équilibrés et basses propres." } },
+        "q3": { "type": "question", "settings": { "question": "Ont-ils un délai (latence) ?", "answer": "Non — la connexion filaire garantit zéro latence." } },
+        "q4": { "type": "question", "settings": { "question": "Le câble s'emmêle-t-il facilement ?", "answer": "Le câble est conçu pour résister aux nœuds et torsions." } },
+        "q5": { "type": "question", "settings": { "question": "Sont-ils confortables pour un usage prolongé ?", "answer": "Absolument. Le design ergonomique assure un maintien naturel et sûr." } }
+      },
+      "blocks_order": ["q1", "q2", "q3", "q4", "q5"]
+    }
+  },
+  "order": ["marquee-grey", "contact-main", "what-everyone", "faq"]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "Restons connectés",
+        "subheading": "Abonnez-vous pour des réductions exclusives, des lancements de coloris limités et les annonces de nouveaux produits.",
+        "placeholder": "Entrez votre e-mail",
+        "button_label": "S'INSCRIRE",
+        "show_social": true,
+        "bg_color": "#fffefd"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "menu": "footer",
+        "tagline": "Écouteurs chrome authentiques, vendus exclusivement par nous.",
+        "show_payment_icons": true,
+        "show_country_selector": true
+      }
+    }
+  },
+  "order": ["newsletter", "footer"]
+}
